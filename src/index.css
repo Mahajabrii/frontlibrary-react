@@ -11,3 +11,20 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.sidebar {
+  width: 220px;
+}
+
+.sidebar-collapsed {
+  width: 70px;
+}
+
+.nav-link {
+  padding: 10px;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    position: absolute;
+    z-index: 1000;
+  }
+}
